@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Real Chat</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="send">Send</string>
+    <string name="fast">Fast (500+ words)</string>
+    <string name="balanced">Balanced · Rethink 1x (500+ words)</string>
+    <string name="thinking">Thinking · Rethink 2x (500+ words)</string>
+</resources>
+

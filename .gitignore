@@ -1,0 +1,21 @@
+# Android
+**/.gradle/
+**/build/
+**/.cxx/
+local.properties
+*.jks
+*.keystore
+
+# Runtime assets and model weights
+*.onnx
+*.bin
+*.gguf
+*.safetensors
+*.tflite
+models/
+
+# Python
+__pycache__/
+.venv/
+*.py[cod]
+

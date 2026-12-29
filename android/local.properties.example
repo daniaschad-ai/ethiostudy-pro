@@ -1,0 +1,4 @@
+# Copy this file to local.properties and replace placeholder values.
+STUDY_ENGINE_BASE_URL=https://api.ethiostudy.example
+CHECKOUT_BASE_URL=https://pay.ethiostudy.example
+LICENSE_ED25519_PUBLIC_KEY=
