@@ -14,12 +14,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - uses: android-actions/setup-android@v3
-        with:
-          cmdline-tools-version: "11076708"
       - name: Install native build tools
         run: |
-          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0" \
+          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" \
             "ndk;27.0.12077973" "cmake;3.31.6"
       - name: Configure release signing
         env:
